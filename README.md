@@ -16,7 +16,9 @@ InventIQ is a custom controller I developed during my electronics R&D internship
 
 ## 🔌 Circuit diagram and PCB
 
-[![InventIQ schematic overview. Open the PDF to zoom into individual circuits.](images/schematic.png)](hardware/schematic.pdf)
+[![InventIQ original schematic rendered from the PDF](images/schematic.png)](hardware/schematic.pdf)
+
+Schematic preview rendered directly from the [original PDF](hardware/schematic.pdf). Open the PDF to zoom into the exact circuits and component labels.
 
 [Full schematic](hardware/schematic.pdf) · [PCB layers and 3D views](hardware/pcb.pdf) · [Bill of materials](hardware/InventIQ_BOM.xlsx) · [Gerber archive](hardware/InventIQ_Gerber.zip)
 
